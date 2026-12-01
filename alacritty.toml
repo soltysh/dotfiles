@@ -7,6 +7,14 @@ family = "DejaVu Sans Mono"
 [selection]
 save_to_clipboard = true
 
+[[hints.enabled]]
+regex = "https?://[^\u0000-\u001F\u007F-\u009F<>\"\\s{-}\\^⟨⟩`]+"
+command = "xdg-open"
+hyperlinks = false
+post_processing = true
+mouse.enabled = true
+binding = { key = "U", mods = "Control|Shift" }
+
 [colors.primary]
 background = "#232627"
 foreground = "#fcfcfc"
